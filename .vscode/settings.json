@@ -1,0 +1,7 @@
+{
+    "code-runner.runInTerminal": true,
+    "code-runner.executorMap": {
+        "typescript": "cd \"$env:WORKSPACE_FOLDER\" | Out-Null; npx tsx"
+    },
+    "code-runner.clearPreviousOutput": true
+}
