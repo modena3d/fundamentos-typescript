@@ -2,6 +2,6 @@
 export interface MeusProdutos {
     id?: number;
     nome?: string;
-    preço?: number;
+    preço: number;
     marca?: string
 }
